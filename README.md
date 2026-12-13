@@ -24,9 +24,9 @@ Latihan ini bertujuan untuk memahami alur kerja dasar konsep **MVC (Model-View-C
 
 * **Halaman /halo ([http://127.0.0.1:8000/halo](http://127.0.0.1:8000/halo)**: Menampilkan teks "Halo, bro" secara langsung dari Route.
 <img width="731" height="580" alt="Screenshot 2026-12-14 at 01 36 54" src="https://github.com/user-attachments/assets/40932a41-608d-4559-b6ef-fdcd07ba7444" />
-Keterangan gambar: Pengujian endpoint /halo yang mengembalikan string langsung dari routes/web.php.
+** Keterangan gambar: Pengujian endpoint /halo yang mengembalikan string langsung dari routes/web.php.
 
 * **Halaman /halo-juga ([http://127.0.0.1:8000/halo-juga](http://127.0.0.1:8000/halo-juga)**: Menampilkan teks "halo juga, bro" dengan judul tab browser "Halo Bro".Keterangan gambar: Pengujian endpoint /halo-juga menggunakan alur lengkap Route $\rightarrow$ SiteController $\rightarrow$ View halo_juga.blade.php.
 <img width="572" height="397" alt="Screenshot 2026-12-14 at 01 38 53" src="https://github.com/user-attachments/assets/ae3a1cd4-9c19-41d4-9203-eb5d3f39de65" />
-Keterangan gambar: Pengujian endpoint /halo-juga menggunakan alur lengkap Route $\rightarrow$ SiteController $\rightarrow$ View halo_juga.blade.php.
+** Keterangan gambar: Pengujian endpoint /halo-juga menggunakan alur lengkap Route $\rightarrow$ SiteController $\rightarrow$ View halo_juga.blade.php.
 
